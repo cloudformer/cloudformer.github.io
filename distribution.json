@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-03",
   "github": {
     "public_repos": 24,
-    "commits_30d": 260,
+    "commits_30d": 263,
     "tags": 90
   },
   "registry": {
     "modules": 10,
     "versions": 13,
-    "downloads": 156
+    "downloads": 135
   },
   "pypi": {
     "packages": 24,
@@ -24,5 +24,8 @@
     "plugins": 1,
     "skills": 2,
     "mcp_servers": 1
+  },
+  "stale": {
+    "pypi": "2026-12-03"
   }
 }
