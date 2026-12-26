@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "github": {
     "public_repos": 16,
-    "commits_30d": 94,
-    "tags": 90
+    "commits_30d": 95,
+    "tags": 93
   },
   "registry": {
     "modules": 10,
-    "versions": 13,
-    "downloads": 194
+    "versions": 15,
+    "downloads": 205
   },
   "pypi": {
     "packages": 25,
-    "releases": 119,
-    "downloads_30d": 6079
+    "releases": 120,
+    "downloads_30d": 5927
   },
   "mcp": {
     "servers": 1,
